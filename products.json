@@ -1,0 +1,50 @@
+[
+  {
+    "id": "af1_hamava",
+    "name": "Air Force 1 Hamava",
+    "price": "₹1999",
+    "image": "airforce1_hamava.jpg"
+  },
+  {
+    "id": "nb_550_bw",
+    "name": "New Balance 550 Black & White",
+    "price": "₹1999",
+    "image": "nb_550_bw.jpg"
+  },
+  {
+    "id": "nb_550_white",
+    "name": "New Balance 550 White",
+    "price": "₹1999",
+    "image": "nb_550_white.jpg"
+  },
+  {
+    "id": "dunk_bw",
+    "name": "Nike Dunk Black & White",
+    "price": "₹1999",
+    "image": "dunk_bw.jpg"
+  },
+  {
+    "id": "travis_reverse_mocha",
+    "name": "Travis Scott Reverse Mocha",
+    "price": "₹1999",
+    "image": "travis_reverse_mocha.jpg"
+  },
+  {
+    "id": "sb_reverse_travis",
+    "name": "Travis Scott - Reverse (official)",
+    "price": "₹1999",
+    "image": "travis_official.jpg"
+  },
+  {
+    "id": "af1_black_teal",
+    "name": "Air Force 1 Black - Teal Swoosh",
+    "price": "₹1999",
+    "image": "af1_black_teal.jpg"
+  },
+  {
+    "id": "af1_black_teal_alt",
+    "name": "AF1 Black Teal (alt pics)",
+    "price": "₹1999",
+    "image": "af1_black_teal_alt.jpg"
+  }
+]
